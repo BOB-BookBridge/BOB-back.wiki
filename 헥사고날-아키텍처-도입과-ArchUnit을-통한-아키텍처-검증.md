@@ -4,10 +4,9 @@
 
 BookBridge 프로젝트를 개발하면서 가장 크게 고민했던 부분은 **도메인 간의 의존성을 어떻게 관리할 것인가**였습니다.
 
-전통적인 계층형 아키텍처(Layered Architecture)로 개발하다 보면 자연스럽게 다음과 같은 상황이 발생합니다.
+계층형 아키텍처를 기준으로 개발하다 보면 자연스럽게 다음과 같은 상황이 발생하곤 했습니다.
 
 ```java
-// 전통적인 방식: Service 간 직접 의존
 @Service
 @RequiredArgsConstructor
 public class PostService {
